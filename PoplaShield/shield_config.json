@@ -1,0 +1,30 @@
+{
+  "learning_rate": 0.15,
+  "log_level": "INFO",
+  "save_state_interval": 30,
+  "max_attack_history": 2000,
+  "defense_thresholds": {
+    "ip_reputation_threshold": 50,
+    "threat_level_threshold": 7,
+    "malicious_payload_threshold": 25,
+    "block_threshold": 50
+  },
+  "evolution_parameters": {
+    "successful_defense_boost": 5,
+    "failed_defense_boost": 20,
+    "success_rate_increase": 0.15,
+    "success_rate_decrease": 0.075,
+    "max_effectiveness_score": 100
+  },
+  "training_settings": {
+    "default_duration_minutes": 5,
+    "default_attack_frequency": 2.5,
+    "wave_size_range": [1, 5],
+    "attack_interval_variance": 0.5
+  },
+  "monitoring": {
+    "stats_report_interval": 30,
+    "progress_check_interval": 5,
+    "auto_save_enabled": true
+  }
+}

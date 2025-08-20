@@ -1,0 +1,36 @@
+# CyberShield - Adaptive Defense System Requirements
+# Core Python libraries (most should be available by default)
+
+# Note: This project uses primarily Python standard library modules
+# The following are typically included with Python installations
+
+# Standard library dependencies (no installation needed):
+# - json
+# - time  
+# - hashlib
+# - logging
+# - threading
+# - datetime
+# - collections
+# - dataclasses (Python 3.7+)
+# - typing
+# - pickle
+# - os
+# - random
+# - sys
+
+# If you're running Python 3.6 or older, you may need:
+# dataclasses>=0.6
+
+# Optional enhancements (uncomment if desired):
+# numpy>=1.19.0          # For advanced statistical analysis
+# scipy>=1.5.0           # For machine learning enhancements  
+# matplotlib>=3.3.0      # For visualization dashboards
+# pandas>=1.1.0          # For data analysis and reporting
+# scikit-learn>=0.24.0   # For ML-based threat classification
+# cryptography>=3.0.0    # For enhanced security features
+
+# Development/Testing (optional):
+# pytest>=6.0.0          # For unit testing
+# pylint>=2.6.0          # For code quality
+# black>=20.8b1          # For code formatting
